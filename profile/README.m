@@ -6,11 +6,11 @@
 
 ## 🔍 Core Free Tools
 
-- 🌍 **[IP & Anonymity Checker](https://whoer.help)** — Inspect your public IPv4/IPv6, ISP, ASN, live DNS resolver, VPN/Proxy/Tor detection, live 4-list DNSBL blacklist check, timezone alignment, and HTML5 Canvas/WebGL browser fingerprint.
-- 📍 **[My Location (GPS & IP Map)](https://whoer.help/my-location)** — Find your current city, coordinates, accuracy radius, and optional browser GPS street address on an interactive map.
-- 🔎 **[Domain WHOIS & Live DNS Lookup](https://whoer.help/whois)** — Query ICANN RDAP across 1,200+ TLDs (`.com`, `.help`, `.ai`, `.xyz`, `.io`, `.org`, etc.) plus live `A`, `AAAA`, `NS`, `MX`, and `TXT/SPF` records.  
-  *Quick shortcut:* visit `https://whoer.help/domain.com` (e.g. [whoer.help/google.com](https://whoer.help/google.com)).
-- 📚 **[Privacy & Networking Guides](https://whoer.help/blog)** — Practical articles on DNS leaks, browser fingerprinting, DNSBL blacklists, VPNs, proxies, and domain WHOIS.
+- 🌍 **[IP & Anonymity Checker]( https://whoer.help ) — Inspect your public IPv4/IPv6, ISP, ASN, live DNS resolver, VPN/Proxy/Tor detection, live 4-list DNSBL blacklist check, timezone alignment, and HTML5 Canvas/WebGL browser fingerprint.
+- 📍 **[My Location (GPS & IP Map)]( https://whoer.help/my-location ) — Find your current city, coordinates, accuracy radius, and optional browser GPS street address on an interactive map.
+- 🔎 **[Domain WHOIS & Live DNS Lookup]( https://whoer.help/whois )** — Query ICANN RDAP across 1,200+ TLDs (`.com`, `.help`, `.ai`, `.xyz`, `.io`, `.org`, etc.) plus live `A`, `AAAA`, `NS`, `MX`, and `TXT/SPF` records.  
+  *Quick shortcut:* visit ` https://whoer.help/domain.com ` (e.g. [ whoer.help/google.com ]( https://whoer.help/google.com )).
+- 📚 **[Privacy & Networking Guides]( https://whoer.help/blog )** — Practical articles on DNS leaks, browser fingerprinting, DNSBL blacklists, VPNs, proxies, and domain WHOIS.
 
 ---
 
@@ -40,4 +40,4 @@ WHOER.help is available natively in 6 languages:
 ## 📬 Contact
 
 Have questions, feedback, or partnership inquiries?  
-📧 **contactwhoer@whoer.help** • 🌐 **[https://whoer.help](https://whoer.help)**
+📧 **contactwhoer@whoer.help** • 🌐 **[https://whoer.help]( https://whoer.help )**
